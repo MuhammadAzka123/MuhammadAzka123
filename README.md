@@ -18,23 +18,28 @@
 
 <h2>🎯 Bidang yang Saya Minati</h2>
 
-**🌐 Web Development**
-
-<p>
-  Tertarik mempelajari dan mengembangkan aplikasi web yang responsif dan fungsional.
-</p>
-
-**📱 Mobile Development**
-
-<p>
-  Tertarik mengembangkan aplikasi mobile serta mempelajari berbagai teknologi pengembangan aplikasi.
-</p>
-
-**🖧 Networking**
-
-<p>
-  Tertarik mempelajari jaringan komputer, konektivitas, dan teknologi jaringan.
-</p>
+<table>
+  <tr>
+    <td width="33%" align="center">
+      <h3>🌐 Web Development</h3>
+      <p>
+        Tertarik mempelajari dan mengembangkan aplikasi web yang responsif dan fungsional.
+      </p>
+    </td>
+    <td width="33%" align="center">
+      <h3>📱 Mobile Development</h3>
+      <p>
+        Tertarik mengembangkan aplikasi mobile serta mempelajari berbagai teknologi pengembangan aplikasi.
+      </p>
+    </td>
+    <td width="33%" align="center">
+      <h3>🖧 Networking</h3>
+      <p>
+        Tertarik mempelajari jaringan komputer, konektivitas, dan teknologi jaringan.
+      </p>
+    </td>
+  </tr>
+</table>
 
 ---
 
@@ -69,7 +74,6 @@
 
 <p>
   <img src="https://img.shields.io/badge/Cisco_Packet_Tracer-1BA0D7?style=flat-square&logo=cisco&logoColor=white" />
-  <img src="https://img.shields.io/badge/Wireshark-1679A7?style=flat-square&logo=wireshark&logoColor=white" />
 </p>
 
 **Development Tools**
