@@ -74,13 +74,3 @@
 - Meningkatkan kemampuan melalui praktik dan proyek pribadi.
 
 ---
-
-<h2>💡 Goals</h2>
-
-<p>
-  Terus belajar, mengembangkan kemampuan, dan membangun proyek yang bermanfaat di bidang teknologi.
-</p>
-
-<p align="center">
-  <i>Learning, Building, and Exploring New Technologies.</i>
-</p>
